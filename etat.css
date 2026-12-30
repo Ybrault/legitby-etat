@@ -1,0 +1,22 @@
+@font-face { font-family: "Mona Sans"; src: url(mona-sans.woff2) format("woff2"); font-weight: 200 900; font-stretch: 75% 125%; font-display: swap; }
+:root { color-scheme: light dark; --bordeaux: #4a0f26; --fibre: #e6f23c; --fond: #fff; --encre: #2b0716; --encre-2: #6d4a57; --carte: #fdf3f5; --trait: #ecd3da; --action: #4a0f26; --sur-action: #fff; }
+@media (prefers-color-scheme: dark) { :root { --fond: #160509; --encre: #fdf0f3; --encre-2: #d3aeba; --carte: #250d16; --trait: #5a2d3c; --action: #f7becd; --sur-action: #2b0716; } }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; min-height: 100vh; background: var(--fond); color: var(--encre); font: 400 1.0625rem/1.55 "Mona Sans", system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+header { background: var(--bordeaux); color: #fff; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px max(5vw, 18px, env(safe-area-inset-right)) 16px max(5vw, 18px, env(safe-area-inset-left)); }
+header strong { font-stretch: 112%; font-size: 1.2rem; }
+header a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; }
+main { max-width: 720px; padding: clamp(40px, 8vw, 88px) max(5vw, 18px, env(safe-area-inset-right)) 56px max(5vw, 18px, env(safe-area-inset-left)); margin: 0 auto; }
+h1, h2 { font-stretch: 112%; font-weight: 640; line-height: 1.1; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+h1 { font-size: min(clamp(2rem, 6vw, 3rem), 9vw); overflow-wrap: break-word; }
+h2 { font-size: 1.5rem; margin-top: 48px; }
+p { margin: 16px 0 0; text-wrap: pretty; }
+.doux { color: var(--encre-2); }
+#message { background: var(--carte); border: 1px solid var(--trait); border-radius: 24px; padding: 20px 24px; margin-top: 28px; }
+dl { margin: 28px 0 0; border-top: 1px solid var(--trait); }
+dl div { display: flex; justify-content: space-between; gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--trait); }
+dd { flex: none; margin: 0; font-weight: 640; text-align: right; }
+[hidden] { display: none !important; }
+button { font: inherit; font-weight: 640; margin-top: 28px; min-height: 48px; padding: 0 24px; border: 0; border-radius: 999px; background: var(--action); color: var(--sur-action); cursor: pointer; }
+main a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
